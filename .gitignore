@@ -1,0 +1,17 @@
+# Secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# State
+.current_endpoint
+
+# Logs
+*.log
+
+# Backups
+*.bak

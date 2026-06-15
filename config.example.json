@@ -1,0 +1,12 @@
+{
+  "endpoints": [
+    {"id": "ep-01", "name": "Endpoint A (eu-central)",   "host": "1.example.com", "url": "https://1.example.com/probe"},
+    {"id": "ep-02", "name": "Endpoint B (eu-east)",      "host": "2.example.com", "url": "https://2.example.com/probe"},
+    {"id": "ep-03", "name": "Endpoint C (eu-west)",      "host": "3.example.com", "url": "https://3.example.com/probe"},
+    {"id": "ep-04", "name": "Endpoint D (eu-south)",     "host": "4.example.com", "url": "https://4.example.com/probe"},
+    {"id": "ep-05", "name": "Endpoint E (us-east)",      "host": "5.example.com", "url": "https://5.example.com/probe"},
+    {"id": "ep-06", "name": "Endpoint F (eastern-eu)",   "host": "6.example.com", "url": "https://6.example.com/probe"},
+    {"id": "ep-07", "name": "Endpoint G (uk)",           "host": "7.example.com", "url": "https://7.example.com/probe"},
+    {"id": "ep-08", "name": "Endpoint H (eu-central-2)", "host": "8.example.com", "url": "https://8.example.com/probe"}
+  ]
+}
